@@ -149,7 +149,7 @@ if __name__ == '__main__':
     parser.add_argument("--ckt_path", type=str, default='', help="Path to the pre-trained model (default: '')")
 
     parser.add_argument("--exp_indx", type=int, default=0, help="Index of the experiment (default: 0)")
-    parser.add_argument("--epoch", type=int, default=5, help="Number of epochs (default: 10)")
+    parser.add_argument("--epoch", type=int, default=10, help="Number of epochs (default: 10)")
     parser.add_argument("--learning_rate", type=float, default=0.00015, help="Learning rate (default: 0.00015)")
     parser.add_argument("--batch_size", type=int, default=1, help="Batch size (default: 1)")
 
