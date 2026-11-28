@@ -15,7 +15,7 @@ Download the pretrained weights from [Google Drive](https://drive.google.com/dri
 First, download our pretrained weights and specify the checkpoint path using `--ckt_path`. The following command loads `weights/xx.pth` and evaluates on **MVTec-AD**:
 
 ```bash
-  python test1.py \
+  python test.py \
   --ckt_path weights/train_on_visa.pth \
   --testing_data mvtec
 ```
