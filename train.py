@@ -133,9 +133,9 @@ def str2bool(v):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser("DLVP-CLIP", add_help=True)
 
-    parser.add_argument("--training_data", type=str, default=["visa"], nargs='+',
+    parser.add_argument("--training_data", type=str, default=["mvtec"], nargs='+',
                         help="Datasets for training (default: ['mvtec'])")
-    parser.add_argument("--testing_data", type=str, default="mvtec", help="Dataset used for evaluation")
+    parser.add_argument("--testing_data", type=str, default="brain_mri", help="Dataset used for evaluation")
 
     parser.add_argument("--save_path", type=str, default='./workspaces',
                         help="Directory to save results (default: './workspaces')")
