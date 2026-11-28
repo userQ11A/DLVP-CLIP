@@ -145,7 +145,7 @@ if __name__ == '__main__':
 
     # Paths and configurations
     #workspaces/models/3.pth
-    parser.add_argument("--ckt_path", type=str, default=str(Path(__file__).resolve().parent / 'weights' / '9419.pth'),
+    parser.add_argument("--ckt_path", type=str, default='',
                         help="Path to the pre-trained model (default: weights/dlvp_clip.pth)")
 
     parser.add_argument("--testing_model", type=str, default="dataset", choices=["dataset", "image"],
