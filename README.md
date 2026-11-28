@@ -30,3 +30,6 @@ Run the following command from the repository root to train on **VisA** and vali
   --testing_data mvtec \
   --save_path ./workspaces/visa_train
 ```
+## Acknowledgements
+
+Our code is mainly based on [AdaCLIP](https://github.com/caoyunkang/AdaCLIP). We thank the authors for their valuable work.
